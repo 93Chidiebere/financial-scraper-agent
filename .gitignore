@@ -1,4 +1,9 @@
 .venv/
+downloads/
+extracted_data/
+.env
 __pycache__/
 *.pyc
-.env
+*.png
+.idea/
+.vscode/
